@@ -7,8 +7,8 @@
 Long-term GitHub traffic history, follower tracking and repository insights, on one dashboard.
 
 [![Live](https://img.shields.io/badge/Live-gitpulse.vercel.app-4f8ef7?style=flat&logo=vercel&logoColor=white)](https://gitpulse.vercel.app)
-[![Stars](https://img.shields.io/github/stars/AayanMakandar-lab/GitPulse?style=flat&logo=github&color=yellow)](https://github.com/Aayan Makandar/GitPulse/stargazers)
-[![Issues](https://github.com/aayanmamakandar-lab/GitPulse-main/issues?q=is%3Aissue+state%3Aopen)](https://github.com/Aayan Makandar/GitPulse/issues)
+[![Stars](https://img.shields.io/github/stars/AayanMakandar-lab/GitPulse?style=flat&logo=github&color=yellow)](https://github.com/AayanMakandar-lab/GitPulse/stargazers)
+[![Issues](https://github.com/aayanmamakandar-lab/GitPulse-main/issues?q=is%3Aissue+state%3Aopen)](https://github.com/AayanMakandar-lab/GitPulse/issues)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat)](LICENSE)
 
 [Live demo](https://gitpulse.vercel.app) · [Documentation](docs/README.md) · [Report a bug](https://github.com/Aayan Makandar/GitPulse/issues)
