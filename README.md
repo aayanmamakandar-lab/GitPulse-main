@@ -11,7 +11,7 @@ Long-term GitHub traffic history, follower tracking and repository insights, on 
 [![Issues](https://github.com/aayanmamakandar-lab/GitPulse-main/issues?style=flat&logo=github)](https://github.com/AayanMakandar-lab/GitPulse/issues)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat)](LICENSE)
 
-[Live demo](https://gitpulse.vercel.app) · [Documentation](docs/README.md) · [Report a bug](https://github.com/Aayan Makandar/GitPulse/issues)
+[Live demo](https://gitpulse.vercel.app) · [Documentation](docs/README.md) · [Report a bug](https://github.com/AayanMakandar-lab/GitPulse/issues)
 
 </div>
 
