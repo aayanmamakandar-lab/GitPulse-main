@@ -157,7 +157,7 @@ Contributions, bug reports and ideas are welcome.
 3. Run the tests and type-check (above).
 4. Open a pull request explaining what changed and why.
 
-Found a bug or have a suggestion? [Open an issue](https://github.com/Aayan Makandar/GitPulse/issues).
+Found a bug or have a suggestion? [Open an issue](https://github.com/AayanMakandar-lab/GitPulse/issues).
 
 ## License
 
